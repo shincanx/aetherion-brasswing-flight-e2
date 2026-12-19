@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aetherion Brasswing — Sky-Island Ring Run</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1b1030; }
+  #sky { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { position: fixed; inset: 0; display: none; place-items: center; color: #ffe9c4;
+    font: 600 18px/1.5 "Segoe UI", Arial, sans-serif; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720" aria-label="Aetherion Brasswing flight game canvas"></canvas>
+<div id="fallback">Aetherion Brasswing needs a desktop browser with canvas support.<br>
+Fly with WASD / arrow keys and the mouse.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
